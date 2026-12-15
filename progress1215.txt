@@ -3,139 +3,151 @@ Date: 15/12/2026
 Baseline: players1112all.json
 Rule: NEW or NR → rating is counted as progress from 0 to the new rating.
 Places: current ← previous; NR is shown as -.
-Sort: numeric progress descending; rows without a change in that rating are last.
+Sort: current place ascending (left number in places); NEW and CHANGED together; NR rows last.
 
 Doubles progress
 Rows: 414; numeric progress: 126; no doubles change/new numeric rating: 288
 
 category | name                      | ru-name                  | duprId | age | doubles | progress | places
 ---------+---------------------------+--------------------------+--------+-----+---------+----------+----------
+CHANGED  | Yana Newell               | Яна Невель               | 3LWKMQ | 28  | 5.567   | -0.005   | 1 ← 1
+CHANGED  | Maria Klokotzky           | Мария Клокоцки           | 9PR06E | 39  | 5.484   | +0.005   | 2 ← 2
+CHANGED  | Bảo  Nguyễn               | Бо Нгуен                 | YN0KOG | 22  | 4.727   | -0.096   | 4 ← 4
+CHANGED  | Yaroslav Prostakov        | Ярослав Простаков        | EP0YVV | 29  | 4.576   | +0.082   | 6 ← 13
+CHANGED  | Ekaterina Chudnenko       | Екатерина Чудненко       | 8GXE0D | 43  | 4.569   | +0.001   | 7 ← 6
+CHANGED  | Andrei Suslov             | Андрей Суслов            | M2DO2D | 35  | 4.568   | +0.039   | 8 ← 10
+CHANGED  | Ruslan Nurmatov           | Руслан Нурматов          | X2YW5X | 45  | 4.554   | +0.032   | 9 ← 11
+CHANGED  | Maxim Maltsev             | Максим Мальцев           | KXP2N6 | 20  | 4.532   |          | 10 ← 8
+CHANGED  | Dmitry Eremin             | Дмитрий Еремин           | LWKNDQ | 53  | 4.512   | +0.026   | 12 ← 14
+CHANGED  | Andrey Romashov           | Андрей Ромашов           | RX57KQ | 46  | 4.452   | +0.050   | 14 ← 18
+CHANGED  | Kseniia Anufrieva         | Ксения Ануфриева         | DPLKMX | 25  | 4.435   | +0.011   | 16 ← 16
+CHANGED  | Ruslana Dorma             | Руслана Дорма            | RDONPE | 21  | 4.424   | -0.127   | 17 ← 7
+CHANGED  | Ksenia  Bezrukova         | Ксения Безрукова         | V20JL7 | 36  | 4.287   | -0.057   | 22 ← 21
+CHANGED  | Sofiia Sharonova          | София Шаронова           | 2PMWNR | 26  | 4.285   | +0.035   | 23 ← 25
+CHANGED  | хиеу чан                  | хиеу чан                 | J5MJ6W | 37  | 4.243   | -0.050   | 25 ← 23
+CHANGED  | Vadim Maltsev             | Вадим Мальцев            | RYO2XE | 20  | 4.222   |          | 26 ← 26
 NEW      | Hung Nguyen               | Нгуен Хунг               | OE9007 | 27  | 4.199   | +4.199   | 28 ← -
+CHANGED  | Ekaterina Ogurtsova       | Екатерина Огурцова       | M2D5EV | 17  | 4.191   | +0.046   | 29 ← 34
+CHANGED  | Dmitriy Demidenko         | Дмитрий Демиденко        | X2EKV4 | 57  | 4.182   | +0.094   | 30 ← 43
+CHANGED  | Artem Glinkin             | Артем Глинкин            | M9N97D | 42  | 4.171   | +0.072   | 31 ← 41
 NEW      | Varvara Guseva            | Варвара Гусева           | P744NZ | 17  | 4.163   | +4.163   | 34 ← -
+CHANGED  | Sofia  Rodina             | София Родина             | EX2QNJ | 18  | 4.162   | +0.079   | 35 ← 44
+CHANGED  | Max Kulikov               | Максим Куликов           | 7JVO50 | 46  | 4.151   | +0.086   | 36 ← 45
 NEW      | Arseniy  Voytenkov        |                          | KJZZ2K | 17  | 4.145   | +4.145   | 37 ← -
-NEW      | Irina Kanygina            | Ирина Каныгина           | 2KK7DR | 22  | 4.060   | +4.060   | 49 ← -
+CHANGED  | Ma Chuong Hoang           | Ма Чуонг Хоанг           | 7J5ZY0 | 36  | 4.142   | -0.018   | 38 ← 33
+CHANGED  | mariia grishina           | Мария Гришина            | JVY0NM | 13  | 4.137   |          | 40 ← 36
+CHANGED  | Timur Bairamukov          | Тимур Байрамуков         | 552MEP | 35  | 4.118   | -0.055   | 43 ← 30
+CHANGED  | Amir Salimgareev          | Амир Салимгареев         | 9DO4E7 | 19  | 4.105   | +0.101   | 45 ← 55
+CHANGED  | Pham Thanh Tung           | Фам Тхань Тунг           | 5E5990 | 52  | 4.095   | -0.017   | 46 ← 40
 CHANGED  | Svetlana  Loginova        | Светлана Логинова        | JMV2JW | 25  | 4.060   | +4.060   | 48 ← -
+NEW      | Irina Kanygina            | Ирина Каныгина           | 2KK7DR | 22  | 4.060   | +4.060   | 49 ← -
+CHANGED  | Nikolay Sidorov           | Николай Сидоров          | X26XR7 | 34  | 4.032   | -0.003   | 53 ← 49
+CHANGED  | Nikolay Ivanov            | Николай Иванов           | YM2REG | 19  | 4.031   | +0.023   | 54 ← 54
+CHANGED  | Alexander Elfimov         | Александр Елфимов        | 567JML | 33  | 4.018   |          | 56 ← 52
+CHANGED  | Сергей Борисенко          | Сергей Борисенко         | NKG20W | 43  | 4.018   | -0.176   | 57 ← 29
+CHANGED  | Karina Kashtaner          | Карина Каштанер          | 4PK4GM | 20  | 3.989   | -0.035   | 59 ← 50
+CHANGED  | daniil golinskikh         | Даниил Голинских         | EPV0WW | 13  | 3.942   |          | 63 ← 60
+CHANGED  | Kirill Sirin              | Кирилл Сирин             | YXN5ND | 36  | 3.941   | -0.067   | 64 ← 53
+CHANGED  | nikol platonova           | Николь Платонова         | M69VVD | 13  | 3.913   |          | 73 ← 69
 NEW      | Egor Madiev               | Егор Мадиев              | 9RRXN7 | 14  | 3.843   | +3.843   | 77 ← -
+CHANGED  | Vladimir  Merzliakov      | Владимир Мерзляков       | LVO2J6 | 38  | 3.835   | -0.050   | 78 ← 70
+CHANGED  | Vadik P.                  | Вадик П                  | NNN5EZ | 38  | 3.814   | -0.395   | 82 ← 28
+CHANGED  | Tung Hoang                | Тунг Хоанг               | J5J00J | 15  | 3.798   | -0.042   | 87 ← 74
 CHANGED  | Quoc Thang Nguyen         | Куок Тханг Нгуен         | 7JX559 | 23  | 3.787   | +3.787   | 88 ← -
+CHANGED  | Alexander Uvarov          | Александр Уваров         | DYEKRX | 29  | 3.748   |          | 95 ← 88
+CHANGED  | Vadim Amelin              | Вадим Амелин             | WZG2LL | 29  | 3.741   | +0.099   | 97 ← 112
+CHANGED  | viktoriia marulina        | Виктория Марулина        | M69VQD | 13  | 3.724   |          | 102 ← 95
+CHANGED  | Andrey  Davidchik         | Андрей Давидчик          | 7ZYJ70 | 41  | 3.715   | +0.030   | 103 ← 104
+CHANGED  | Maksim Frolov             | Максим Фролов            | 0PGVEN | 22  | 3.704   | +0.037   | 108 ← 108
+CHANGED  | Anastasia Tulsanova       | Анастасия Тульсанова     | J599E4 | 17  | 3.670   | -0.034   | 114 ← 100
+CHANGED  | Maxim Belokopytov         | Максим Белокопытов       | MEOPKP | 21  | 3.667   | -0.012   | 115 ← 105
+CHANGED  | Anton Yermakov            | Антон Ермаков            | 76VKYN | 39  | 3.659   | +0.055   | 117 ← 125
+CHANGED  | Nikolay Chernyshov        | Николай Чернышов         | RYX4WM | 31  | 3.654   | +0.014   | 118 ← 113
+CHANGED  | Grigorii Preobrazhenskii  | Григорий Преображенский  | JMWDO4 | 14  | 3.645   | -0.012   | 120 ← 110
+CHANGED  | Viktoriia Babaeva         | Виктория Бабаева         | 0X6EW4 | 14  | 3.636   |          | 121 ← 114
 NEW      | Георгий  Жук              | Георгий Жук              | JKMVRO | 20  | 3.636   | +3.636   | 122 ← -
 NEW      | artem kashpur             | Артем Кашпур             | L4PM4K | 18  | 3.636   | +3.636   | 123 ← -
 NEW      | Mikhail Semenov           | Михаил Семенов           | P7GM5M | 37  | 3.636   | +3.636   | 124 ← -
 NEW      | Aleksei Bazylev           |                          | YO5254 | 36  | 3.633   | +3.633   | 126 ← -
 CHANGED  | Preobrazhenskii Vladislav | Преображенский Владислав | DDR2ZX | 49  | 3.630   | +3.630   | 128 ← -
 NEW      | Vladislav Preobrazhenskii |                          | 07P2WQ | 49  | 3.626   | +3.626   | 131 ← -
+CHANGED  | Nikita Milekhin           | Никита Милехин           | ZWO6WP | 29  | 3.625   |          | 132 ← 120
+CHANGED  | Anna Trebukh              | Анна Требух              | KZYKVY | 18  | 3.614   | +0.133   | 135 ← 157
+CHANGED  | Jason  Goldstein          | Джейсон Гольдштейн       | D9OJ2M | 37  | 3.605   | +0.010   | 138 ← 127
+CHANGED  | Vitalii Ermilov           | Виталий Ермилов          | JYXZNW | 40  | 3.603   | -0.031   | 139 ← 115
 NEW      | Alena Nikonova            |                          | ZY0GML | 16  | 3.601   | +3.601   | 140 ← -
+CHANGED  | Nikolay Lukashev          | Николай Лукашев          | ONP4EE | 41  | 3.592   | +0.024   | 141 ← 133
+CHANGED  | Vel Kozhukhova            | Кожухова Валерия         | 7MZPQ5 | 17  | 3.578   | +0.026   | 145 ← 139
 NEW      | Alisa Gainullina          | Алиса Гайнуллина         | L44NE6 | 16  | 3.572   | +3.572   | 147 ← -
+CHANGED  | Andrey Zholudev           | Андрей Жолудев           | RYL76Z | 55  | 3.568   |          | 149 ← 134
+CHANGED  | Aleksandr Terskov         | Александр Терсков        | Y4DZ7P | 58  | 3.568   | -0.161   | 150 ← 92
+CHANGED  | Elena Levina              | Елена Левина             | 7KJ4YM | 55  | 3.565   | +0.023   | 151 ← 142
+CHANGED  | Aleksey Nikolaev          | Алексей Николаев         | 7KWONM | 36  | 3.565   | -0.036   | 152 ← 126
+CHANGED  | Матвей кемаев             | Матвей кемаев            | G7Q22Q | 16  | 3.549   | -0.013   | 157 ← 136
+CHANGED  | Tatiana Berezkina         | Татьяна Березкина        | KX66PQ | 41  | 3.487   | +0.015   | 171 ← 160
+CHANGED  | Alexander  Smirnov        | Александр Смирнов        | OZRJ6L | 27  | 3.454   | -0.001   | 179 ← 166
+CHANGED  | Nadezhda Ryzhkova         | Надежда Рыжкова          | 0Q5LV2 | 34  | 3.447   | +0.005   | 182 ← 173
+CHANGED  | Ivan Repetuev             | Иван Репетуев            | PGPXLX | 33  | 3.446   | +0.111   | 184 ← 211
+CHANGED  | Vladislav Demchenko       | Владислав Демченко       | 2QK2RE | 15  | 3.444   | -0.017   | 187 ← 164
+CHANGED  | Andrew Teterin            | Андрей Тетерин           | Y5R7WP | 19  | 3.417   |          | 193 ← 180
+CHANGED  | Vera Ilina                | Вера Ильина              | O69DPP | 31  | 3.412   | +0.030   | 197 ← 190
+CHANGED  | Nga Trinh                 | Нга Трин                 | WKXWWM | 32  | 3.404   | +0.123   | 201 ← 231
+CHANGED  | Ilia Antontsev            | Илья Антонцев            | W5NXVY | 47  | 3.400   | -0.055   | 203 ← 167
 NEW      | Aleksandr Solovev         | Александр Соловьев       | 67YVL0 | 44  | 3.386   | +3.386   | 205 ← -
+CHANGED  | Liana Brix                | Льяна Вязовская          | QPG600 | 62  | 3.380   | +0.012   | 206 ← 196
+CHANGED  | Valeriy Petruk            | Валерий Петрук           | 2Z9X97 | 56  | 3.333   | +0.043   | 229 ← 225
+CHANGED  | Kseniia Guseva            | Ксения Гусева            | JY7GPJ | 29  | 3.333   | +0.043   | 230 ← 226
 NEW      | Asya Antontceva           |                          | 5R7Y20 | 46  | 3.318   | +3.318   | 233 ← -
 CHANGED  | Hoang Thai                | Хоанг Тай                | JP0KX4 | 27  | 3.314   | +3.314   | 235 ← -
 NEW      | ALEKSANDR  SHCHIPELEV     | Александр Щипелев        | 9JM267 | 48  | 3.311   | +3.311   | 237 ← -
+CHANGED  | Oleg Teterin              | Олег Тетерин             | KZY0V6 | 51  | 3.302   | -0.089   | 239 ← 188
+CHANGED  | Karolina Krutova          | Каролина Крутова         | LZM065 | 14  | 3.276   | +0.001   | 250 ← 236
+CHANGED  | Alexandr  Ermokhin        | Александр Ермохин        | R4NQ4N | 42  | 3.240   | -0.036   | 259 ← 235
+CHANGED  | Le Hong Minh              | Ле Хонг Мин              | V2R0ZE | 59  | 3.235   | -0.011   | 261 ← 246
+CHANGED  | Andrey Chernikov          | Андрей Черников          | 67D7VG | 53  | 3.226   | -0.024   | 265 ← 245
 NEW      | Hoa Vu                    |                          | E2X4XO | 58  | 3.215   | +3.215   | 268 ← -
+CHANGED  | Romualds Povasars         | Ромуальдас Повасарс      | V6E67P | 34  | 3.212   | -0.032   | 270 ← 247
+CHANGED  | Tanya Berezkina           | Таня Березкина           | J5WX64 | 41  | 3.195   | -0.231   | 280 ← 177
+CHANGED  | Anton Lukin               | Антон Лукин              | 4ZO6EG | 35  | 3.185   | -0.001   | 282 ← 266
+CHANGED  | Сергей Вдовин             | Сергей Вдовин            | 99RYNV | 61  | 3.185   | -0.293   | 283 ← 158
+CHANGED  | Alina Ilicheva            | Алина Ильичева           | 76RPVN | 41  | 3.135   | -0.163   | 294 ← 222
+CHANGED  | Evgenia Filippova         | Евгения Филиппова        | V45XZJ | 49  | 3.123   | -0.023   | 296 ← 272
+CHANGED  | Ruslana Shulga            | Руслана Шульга           | D9WD2Y | 31  | 3.123   | +0.126   | 297 ← 304
+CHANGED  | Elena Shevchenko          | Елена Шевченко           | M2JEVD | 45  | 3.114   | +0.053   | 298 ← 292
 NEW      | Kristina Emelyanova       |                          | YO56XP | 19  | 3.080   | +3.080   | 310 ← -
+CHANGED  | Phuong Anh Trinh          | Фуонг Ань Тринь          | QX9YN0 | 23  | 3.062   | +0.123   | 312 ← 317
+CHANGED  | Ivan  Grigorev            | Иван Григорьев           | 7N6VOM | 31  | 3.053   | -0.258   | 317 ← 219
+CHANGED  | Rodion Fedoseev           | Родион Федосеев          | Y4G4QK | 41  | 3.025   | +0.027   | 320 ← 303
+CHANGED  | Tima kuznetsov            | Тимофей Кузнецов         | EX0EOJ | 36  | 3.018   | -0.016   | 321 ← 298
+CHANGED  | Nikolay Anankin           | Николай Ананкин          | 90D26K | 46  | 3.017   | +0.107   | 322 ← 325
+CHANGED  | Dmitri Elfimov            | Дмитрий Елфимов          | Y4QMZP | 44  | 3.001   | -0.032   | 325 ← 300
+CHANGED  | Anna Kazakova             | Анна Казакова            | D9E46X | 49  | 2.979   | -0.290   | 329 ← 238
 NEW      | Anna Mironova             | Анна Миронова            | D4709M | 44  | 2.977   | +2.977   | 330 ← -
+CHANGED  | Ekaterina Afanaseva       | Екатерина Афанасьева     | RDQDKN | 38  | 2.951   | +0.056   | 338 ← 330
+CHANGED  | Elena Chunikhina          | Елена Чунихина           | DPJVXL | 54  | 2.893   | -0.141   | 352 ← 299
+CHANGED  | Galina Levina             | Галина Левина            | WZ6ZQQ | 41  | 2.889   | +0.022   | 354 ← 337
+CHANGED  | Philip Lavrentiev         | Филипп Лаврентьев        | KY7L6Y | 45  | 2.884   | +0.143   | 355 ← 372
+CHANGED  | Olga Voron                | Ольга Ворон              | JJ696D | 53  | 2.861   | -0.003   | 361 ← 338
+CHANGED  | Natalya Popova            | Наталья Попова           | O6GRE2 | 63  | 2.847   | -0.003   | 364 ← 341
+CHANGED  | Elena Levoshina           | Елена Левошина           | D9ZW6L | 37  | 2.835   | -0.017   | 367 ← 340
 NEW      | Sergei Mikheev            |                          | L7VP76 | 43  | 2.762   | +2.762   | 386 ← -
 NEW      | Panasik Maria             | Панасик Мария            | NVPL9W | 43  | 2.752   | +2.752   | 392 ← -
-NEW      | Roman Dvoinikov           |                          | 5Y6DW0 | 28  | 2.663   | +2.663   | 417 ← -
-CHANGED  | Daria Shutova             | Дарья Шутова             | QJZ6MD |     | 2.578   | +2.578   | 434 ← -
-CHANGED  | Andrei  Katyrin           | Андрей Катырин           | 0POLMN | 39  | 2.364   | +2.364   | 466 ← -
-NEW      | Sergey Radyukhin          |                          | 44R52K | 38  | 2.062   | +2.062   | 494 ← -
-CHANGED  | Philip Lavrentiev         | Филипп Лаврентьев        | KY7L6Y | 45  | 2.884   | +0.143   | 355 ← 372
-CHANGED  | Anna Trebukh              | Анна Требух              | KZYKVY | 18  | 3.614   | +0.133   | 135 ← 157
-CHANGED  | Ruslana Shulga            | Руслана Шульга           | D9WD2Y | 31  | 3.123   | +0.126   | 297 ← 304
-CHANGED  | Phuong Anh Trinh          | Фуонг Ань Тринь          | QX9YN0 | 23  | 3.062   | +0.123   | 312 ← 317
-CHANGED  | Nga Trinh                 | Нга Трин                 | WKXWWM | 32  | 3.404   | +0.123   | 201 ← 231
-CHANGED  | Ivan Repetuev             | Иван Репетуев            | PGPXLX | 33  | 3.446   | +0.111   | 184 ← 211
-CHANGED  | Nikolay Anankin           | Николай Ананкин          | 90D26K | 46  | 3.017   | +0.107   | 322 ← 325
-CHANGED  | Amir Salimgareev          | Амир Салимгареев         | 9DO4E7 | 19  | 4.105   | +0.101   | 45 ← 55
-CHANGED  | Vadim Amelin              | Вадим Амелин             | WZG2LL | 29  | 3.741   | +0.099   | 97 ← 112
-CHANGED  | Dmitriy Demidenko         | Дмитрий Демиденко        | X2EKV4 | 57  | 4.182   | +0.094   | 30 ← 43
-CHANGED  | Max Kulikov               | Максим Куликов           | 7JVO50 | 46  | 4.151   | +0.086   | 36 ← 45
-CHANGED  | Yaroslav Prostakov        | Ярослав Простаков        | EP0YVV | 29  | 4.576   | +0.082   | 6 ← 13
-CHANGED  | Sofia  Rodina             | София Родина             | EX2QNJ | 18  | 4.162   | +0.079   | 35 ← 44
-CHANGED  | Nikita Smirnov            | Никита Смирнов           | V60LZ7 | 27  | 2.385   | +0.076   | 465 ← 446
-CHANGED  | Artem Glinkin             | Артем Глинкин            | M9N97D | 42  | 4.171   | +0.072   | 31 ← 41
-CHANGED  | Май Фыонг Лоан            | Май Фыонг Лоан           | 2DEQPR | 34  | 2.482   | +0.058   | 454 ← 435
-CHANGED  | Ivan Burimskiy            | Иван Буримский           | 6PMLWD | 40  | 2.656   | +0.056   | 418 ← 406
-CHANGED  | Ekaterina Afanaseva       | Екатерина Афанасьева     | RDQDKN | 38  | 2.951   | +0.056   | 338 ← 330
-CHANGED  | Anton Yermakov            | Антон Ермаков            | 76VKYN | 39  | 3.659   | +0.055   | 117 ← 125
-CHANGED  | Elena Shevchenko          | Елена Шевченко           | M2JEVD | 45  | 3.114   | +0.053   | 298 ← 292
-CHANGED  | Andrey Romashov           | Андрей Ромашов           | RX57KQ | 46  | 4.452   | +0.050   | 14 ← 18
-CHANGED  | Diana Grigoryan           | Диана Григорян           | XORY75 | 17  | 2.714   | +0.049   | 403 ← 395
-CHANGED  | Ekaterina Ogurtsova       | Екатерина Огурцова       | M2D5EV | 17  | 4.191   | +0.046   | 29 ← 34
-CHANGED  | Valeriy Petruk            | Валерий Петрук           | 2Z9X97 | 56  | 3.333   | +0.043   | 229 ← 225
-CHANGED  | Kseniia Guseva            | Ксения Гусева            | JY7GPJ | 29  | 3.333   | +0.043   | 230 ← 226
-CHANGED  | Andrei Suslov             | Андрей Суслов            | M2DO2D | 35  | 4.568   | +0.039   | 8 ← 10
-CHANGED  | Maksim Frolov             | Максим Фролов            | 0PGVEN | 22  | 3.704   | +0.037   | 108 ← 108
-CHANGED  | Sofiia Sharonova          | София Шаронова           | 2PMWNR | 26  | 4.285   | +0.035   | 23 ← 25
-CHANGED  | Valeriia Chekunova        | Валерия Чекунова         | 2ZMM74 | 61  | 2.607   | +0.034   | 431 ← 409
-CHANGED  | Ruslan Nurmatov           | Руслан Нурматов          | X2YW5X | 45  | 4.554   | +0.032   | 9 ← 11
-CHANGED  | Vera Ilina                | Вера Ильина              | O69DPP | 31  | 3.412   | +0.030   | 197 ← 190
-CHANGED  | Andrey  Davidchik         | Андрей Давидчик          | 7ZYJ70 | 41  | 3.715   | +0.030   | 103 ← 104
-CHANGED  | Iaroslava Popovich        | Ярослава Попович         | DD0OJM | 36  | 2.106   | +0.029   | 491 ← 466
-CHANGED  | Rodion Fedoseev           | Родион Федосеев          | Y4G4QK | 41  | 3.025   | +0.027   | 320 ← 303
-CHANGED  | Dmitry Eremin             | Дмитрий Еремин           | LWKNDQ | 53  | 4.512   | +0.026   | 12 ← 14
-CHANGED  | Vel Kozhukhova            | Кожухова Валерия         | 7MZPQ5 | 17  | 3.578   | +0.026   | 145 ← 139
-CHANGED  | Nikolay Lukashev          | Николай Лукашев          | ONP4EE | 41  | 3.592   | +0.024   | 141 ← 133
-CHANGED  | Nikolay Ivanov            | Николай Иванов           | YM2REG | 19  | 4.031   | +0.023   | 54 ← 54
-CHANGED  | Elena Levina              | Елена Левина             | 7KJ4YM | 55  | 3.565   | +0.023   | 151 ← 142
-CHANGED  | Galina Levina             | Галина Левина            | WZ6ZQQ | 41  | 2.889   | +0.022   | 354 ← 337
-CHANGED  | Tatiana Berezkina         | Татьяна Березкина        | KX66PQ | 41  | 3.487   | +0.015   | 171 ← 160
-CHANGED  | Nikolay Chernyshov        | Николай Чернышов         | RYX4WM | 31  | 3.654   | +0.014   | 118 ← 113
-CHANGED  | Liana Brix                | Льяна Вязовская          | QPG600 | 62  | 3.380   | +0.012   | 206 ← 196
-CHANGED  | Kseniia Anufrieva         | Ксения Ануфриева         | DPLKMX | 25  | 4.435   | +0.011   | 16 ← 16
-CHANGED  | Jason  Goldstein          | Джейсон Гольдштейн       | D9OJ2M | 37  | 3.605   | +0.010   | 138 ← 127
-CHANGED  | Nadezhda Ryzhkova         | Надежда Рыжкова          | 0Q5LV2 | 34  | 3.447   | +0.005   | 182 ← 173
-CHANGED  | Maria Klokotzky           | Мария Клокоцки           | 9PR06E | 39  | 5.484   | +0.005   | 2 ← 2
-CHANGED  | Ekaterina Chudnenko       | Екатерина Чудненко       | 8GXE0D | 43  | 4.569   | +0.001   | 7 ← 6
-CHANGED  | Karolina Krutova          | Каролина Крутова         | LZM065 | 14  | 3.276   | +0.001   | 250 ← 236
-CHANGED  | Anton Lukin               | Антон Лукин              | 4ZO6EG | 35  | 3.185   | -0.001   | 282 ← 266
-CHANGED  | Alexander  Smirnov        | Александр Смирнов        | OZRJ6L | 27  | 3.454   | -0.001   | 179 ← 166
-CHANGED  | Olga Voron                | Ольга Ворон              | JJ696D | 53  | 2.861   | -0.003   | 361 ← 338
-CHANGED  | Nikolay Sidorov           | Николай Сидоров          | X26XR7 | 34  | 4.032   | -0.003   | 53 ← 49
-CHANGED  | Natalya Popova            | Наталья Попова           | O6GRE2 | 63  | 2.847   | -0.003   | 364 ← 341
-CHANGED  | Yana Newell               | Яна Невель               | 3LWKMQ | 28  | 5.567   | -0.005   | 1 ← 1
-CHANGED  | Le Hong Minh              | Ле Хонг Мин              | V2R0ZE | 59  | 3.235   | -0.011   | 261 ← 246
-CHANGED  | Maxim Belokopytov         | Максим Белокопытов       | MEOPKP | 21  | 3.667   | -0.012   | 115 ← 105
-CHANGED  | Grigorii Preobrazhenskii  | Григорий Преображенский  | JMWDO4 | 14  | 3.645   | -0.012   | 120 ← 110
-CHANGED  | Матвей кемаев             | Матвей кемаев            | G7Q22Q | 16  | 3.549   | -0.013   | 157 ← 136
-CHANGED  | Tima kuznetsov            | Тимофей Кузнецов         | EX0EOJ | 36  | 3.018   | -0.016   | 321 ← 298
-CHANGED  | Elena Levoshina           | Елена Левошина           | D9ZW6L | 37  | 2.835   | -0.017   | 367 ← 340
-CHANGED  | Vladislav Demchenko       | Владислав Демченко       | 2QK2RE | 15  | 3.444   | -0.017   | 187 ← 164
-CHANGED  | Pham Thanh Tung           | Фам Тхань Тунг           | 5E5990 | 52  | 4.095   | -0.017   | 46 ← 40
-CHANGED  | Ma Chuong Hoang           | Ма Чуонг Хоанг           | 7J5ZY0 | 36  | 4.142   | -0.018   | 38 ← 33
-CHANGED  | Ivan Leontev              | Иван Леонтьев            | 0ZGZ4N | 49  | 2.655   | -0.021   | 419 ← 391
-CHANGED  | Evgenia Filippova         | Евгения Филиппова        | V45XZJ | 49  | 3.123   | -0.023   | 296 ← 272
-CHANGED  | Andrey Chernikov          | Андрей Черников          | 67D7VG | 53  | 3.226   | -0.024   | 265 ← 245
-CHANGED  | Irina Tseboeva            | Ирина Цебоева            | 7ZYR59 | 34  | 2.643   | -0.028   | 421 ← 394
-CHANGED  | Vitalii Ermilov           | Виталий Ермилов          | JYXZNW | 40  | 3.603   | -0.031   | 139 ← 115
-CHANGED  | Romualds Povasars         | Ромуальдас Повасарс      | V6E67P | 34  | 3.212   | -0.032   | 270 ← 247
-CHANGED  | Dmitri Elfimov            | Дмитрий Елфимов          | Y4QMZP | 44  | 3.001   | -0.032   | 325 ← 300
-CHANGED  | Anastasia Tulsanova       | Анастасия Тульсанова     | J599E4 | 17  | 3.670   | -0.034   | 114 ← 100
-CHANGED  | Karina Kashtaner          | Карина Каштанер          | 4PK4GM | 20  | 3.989   | -0.035   | 59 ← 50
-CHANGED  | Aleksey Nikolaev          | Алексей Николаев         | 7KWONM | 36  | 3.565   | -0.036   | 152 ← 126
-CHANGED  | Alexandr  Ermokhin        | Александр Ермохин        | R4NQ4N | 42  | 3.240   | -0.036   | 259 ← 235
 CHANGED  | Veronika I.               | Вероника Искандирова     | JMPR6M | 29  | 2.743   | -0.039   | 394 ← 360
-CHANGED  | Tung Hoang                | Тунг Хоанг               | J5J00J | 15  | 3.798   | -0.042   | 87 ← 74
-CHANGED  | хиеу чан                  | хиеу чан                 | J5MJ6W | 37  | 4.243   | -0.050   | 25 ← 23
-CHANGED  | Vladimir  Merzliakov      | Владимир Мерзляков       | LVO2J6 | 38  | 3.835   | -0.050   | 78 ← 70
-CHANGED  | Timur Bairamukov          | Тимур Байрамуков         | 552MEP | 35  | 4.118   | -0.055   | 43 ← 30
-CHANGED  | Ilia Antontsev            | Илья Антонцев            | W5NXVY | 47  | 3.400   | -0.055   | 203 ← 167
-CHANGED  | Ksenia  Bezrukova         | Ксения Безрукова         | V20JL7 | 36  | 4.287   | -0.057   | 22 ← 21
-CHANGED  | Kirill Sirin              | Кирилл Сирин             | YXN5ND | 36  | 3.941   | -0.067   | 64 ← 53
-CHANGED  | Oleg Teterin              | Олег Тетерин             | KZY0V6 | 51  | 3.302   | -0.089   | 239 ← 188
-CHANGED  | Bảo  Nguyễn               | Бо Нгуен                 | YN0KOG | 22  | 4.727   | -0.096   | 4 ← 4
-CHANGED  | Konstantin Strokov        | Константин Строков       | EPG97M | 45  | 2.623   | -0.096   | 426 ← 378
 CHANGED  | Ekaterina  Efremova       | Екатерина Ефремова       | P5ML0M | 31  | 2.716   | -0.107   | 401 ← 347
-CHANGED  | Ruslana Dorma             | Руслана Дорма            | RDONPE | 21  | 4.424   | -0.127   | 17 ← 7
-CHANGED  | Elena Chunikhina          | Елена Чунихина           | DPJVXL | 54  | 2.893   | -0.141   | 352 ← 299
-CHANGED  | Aleksandr Terskov         | Александр Терсков        | Y4DZ7P | 58  | 3.568   | -0.161   | 150 ← 92
-CHANGED  | Alina Ilicheva            | Алина Ильичева           | 76RPVN | 41  | 3.135   | -0.163   | 294 ← 222
-CHANGED  | Сергей Борисенко          | Сергей Борисенко         | NKG20W | 43  | 4.018   | -0.176   | 57 ← 29
-CHANGED  | Tanya Berezkina           | Таня Березкина           | J5WX64 | 41  | 3.195   | -0.231   | 280 ← 177
+CHANGED  | Diana Grigoryan           | Диана Григорян           | XORY75 | 17  | 2.714   | +0.049   | 403 ← 395
+NEW      | Roman Dvoinikov           |                          | 5Y6DW0 | 28  | 2.663   | +2.663   | 417 ← -
+CHANGED  | Ivan Burimskiy            | Иван Буримский           | 6PMLWD | 40  | 2.656   | +0.056   | 418 ← 406
+CHANGED  | Ivan Leontev              | Иван Леонтьев            | 0ZGZ4N | 49  | 2.655   | -0.021   | 419 ← 391
+CHANGED  | Irina Tseboeva            | Ирина Цебоева            | 7ZYR59 | 34  | 2.643   | -0.028   | 421 ← 394
+CHANGED  | Konstantin Strokov        | Константин Строков       | EPG97M | 45  | 2.623   | -0.096   | 426 ← 378
+CHANGED  | Valeriia Chekunova        | Валерия Чекунова         | 2ZMM74 | 61  | 2.607   | +0.034   | 431 ← 409
+CHANGED  | Daria Shutova             | Дарья Шутова             | QJZ6MD |     | 2.578   | +2.578   | 434 ← -
 CHANGED  | Aliaksandr Kuchynski      | Александр Кучинский      | 4L56XV | 42  | 2.537   | -0.250   | 442 ← 356
-CHANGED  | Ivan  Grigorev            | Иван Григорьев           | 7N6VOM | 31  | 3.053   | -0.258   | 317 ← 219
-CHANGED  | Anna Kazakova             | Анна Казакова            | D9E46X | 49  | 2.979   | -0.290   | 329 ← 238
-CHANGED  | Сергей Вдовин             | Сергей Вдовин            | 99RYNV | 61  | 3.185   | -0.293   | 283 ← 158
-CHANGED  | Vadik P.                  | Вадик П                  | NNN5EZ | 38  | 3.814   | -0.395   | 82 ← 28
+CHANGED  | Май Фыонг Лоан            | Май Фыонг Лоан           | 2DEQPR | 34  | 2.482   | +0.058   | 454 ← 435
+CHANGED  | Nikita Smirnov            | Никита Смирнов           | V60LZ7 | 27  | 2.385   | +0.076   | 465 ← 446
+CHANGED  | Andrei  Katyrin           | Андрей Катырин           | 0POLMN | 39  | 2.364   | +2.364   | 466 ← -
+CHANGED  | Iaroslava Popovich        | Ярослава Попович         | DD0OJM | 36  | 2.106   | +0.029   | 491 ← 466
+NEW      | Sergey Radyukhin          |                          | 44R52K | 38  | 2.062   | +2.062   | 494 ← -
 NEW      | Andrei Gerasimov          | Андрей Герасимов         | 5Q4L55 | 44  | NR      |          | -
 NEW      | Nikita Silaev             | Никита Силаев            | 075YQN | 26  | NR      |          | -
 NEW      | Andrey Mishin             | Андрей Мишин             | OE99E7 | 50  | NR      |          | -
@@ -411,82 +423,95 @@ NEW      | Egor Volkov               |                          | GEX27Q | 22  |
 NEW      | Svetlana Volkova          |                          | GEX2YG | 23  | NR      |          | -
 NEW      | Svetlana Morozova         |                          | E2XE6O | 37  | NR      |          | -
 NEW      | Nastya Mikhailova         |                          | L4KQ6K | 30  | NR      |          | -
-CHANGED  | Alexander Elfimov         | Александр Елфимов        | 567JML | 33  | 4.018   |          | 56 ← 52
-CHANGED  | Alexander Uvarov          | Александр Уваров         | DYEKRX | 29  | 3.748   |          | 95 ← 88
-CHANGED  | Andrey Zholudev           | Андрей Жолудев           | RYL76Z | 55  | 3.568   |          | 149 ← 134
-CHANGED  | Andrew Teterin            | Андрей Тетерин           | Y5R7WP | 19  | 3.417   |          | 193 ← 180
-CHANGED  | Nikita Milekhin           | Никита Милехин           | ZWO6WP | 29  | 3.625   |          | 132 ← 120
-CHANGED  | Viktoriia Babaeva         | Виктория Бабаева         | 0X6EW4 | 14  | 3.636   |          | 121 ← 114
-CHANGED  | Maxim Maltsev             | Максим Мальцев           | KXP2N6 | 20  | 4.532   |          | 10 ← 8
-CHANGED  | Vadim Maltsev             | Вадим Мальцев            | RYO2XE | 20  | 4.222   |          | 26 ← 26
-CHANGED  | daniil golinskikh         | Даниил Голинских         | EPV0WW | 13  | 3.942   |          | 63 ← 60
-CHANGED  | nikol platonova           | Николь Платонова         | M69VVD | 13  | 3.913   |          | 73 ← 69
-CHANGED  | viktoriia marulina        | Виктория Марулина        | M69VQD | 13  | 3.724   |          | 102 ← 95
 CHANGED  | IVAN KOROL                | Иван Король              | JVPXWW | 41  | NR      |          | -
-CHANGED  | mariia grishina           | Мария Гришина            | JVY0NM | 13  | 4.137   |          | 40 ← 36
 
 Singles progress
 Rows: 414; numeric progress: 57; no singles change/new numeric rating: 357
 
 category | name                      | ru-name                  | duprId | age | singles | progress | places
 ---------+---------------------------+--------------------------+--------+-----+---------+----------+----------
+CHANGED  | Yana Newell               | Яна Невель               | 3LWKMQ | 28  | 5.740   |          | 1 ← 1
+CHANGED  | mariia grishina           | Мария Гришина            | JVY0NM | 13  | 5.332   | +0.045   | 3 ← 4
+CHANGED  | Yaroslav Prostakov        | Ярослав Простаков        | EP0YVV | 29  | 5.319   |          | 4 ← 3
 NEW      | Andrey Mishin             | Андрей Мишин             | OE99E7 | 50  | 5.124   | +5.124   | 6 ← -
+CHANGED  | Maxim Maltsev             | Максим Мальцев           | KXP2N6 | 20  | 5.121   | +0.024   | 7 ← 6
+CHANGED  | Ruslan Nurmatov           | Руслан Нурматов          | X2YW5X | 45  | 5.116   | +0.033   | 8 ← 7
+CHANGED  | Nikolay Ivanov            | Николай Иванов           | YM2REG | 19  | 5.021   | +0.267   | 10 ← 15
+CHANGED  | Vadim Maltsev             | Вадим Мальцев            | RYO2XE | 20  | 5.006   | -0.001   | 11 ← 9
+CHANGED  | Maria Klokotzky           | Мария Клокоцки           | 9PR06E | 39  | 4.992   |          | 12 ← 10
 NEW      | Nikita Silaev             | Никита Силаев            | 075YQN | 26  | 4.944   | +4.944   | 13 ← -
+CHANGED  | Sofiia Sharonova          | София Шаронова           | 2PMWNR | 26  | 4.875   | +0.095   | 15 ← 14
+CHANGED  | viktoriia marulina        | Виктория Марулина        | M69VQD | 13  | 4.866   | -0.049   | 16 ← 11
+CHANGED  | Alexander Elfimov         | Александр Елфимов        | 567JML | 33  | 4.776   | +0.173   | 17 ← 22
+CHANGED  | Amir Salimgareev          | Амир Салимгареев         | 9DO4E7 | 19  | 4.771   | +0.093   | 18 ← 17
+CHANGED  | Vadim Amelin              | Вадим Амелин             | WZG2LL | 29  | 4.718   | +0.016   | 19 ← 16
+CHANGED  | Artem Glinkin             | Артем Глинкин            | M9N97D | 42  | 4.714   | +0.079   | 20 ← 19
 NEW      | Георгий  Жук              | Георгий Жук              | JKMVRO | 20  | 4.705   | +4.705   | 21 ← -
 NEW      | Alisa Gainullina          | Алиса Гайнуллина         | L44NE6 | 16  | 4.701   | +4.701   | 22 ← -
 NEW      | Egor Madiev               | Егор Мадиев              | 9RRXN7 | 14  | 4.660   | +4.660   | 23 ← -
+CHANGED  | Grigorii Preobrazhenskii  | Григорий Преображенский  | JMWDO4 | 14  | 4.642   | +0.190   | 25 ← 28
+CHANGED  | Andrei Suslov             | Андрей Суслов            | M2DO2D | 35  | 4.617   | +0.244   | 26 ← 33
+CHANGED  | Ruslana Dorma             | Руслана Дорма            | RDONPE | 21  | 4.610   | -0.173   | 27 ← 13
 CHANGED  | Vel Kozhukhova            | Кожухова Валерия         | 7MZPQ5 | 17  | 4.579   | +4.579   | 28 ← -
+CHANGED  | Karina Kashtaner          | Карина Каштанер          | 4PK4GM | 20  | 4.576   |          | 29 ← 23
+CHANGED  | Karolina Krutova          | Каролина Крутова         | LZM065 | 14  | 4.575   | -0.059   | 30 ← 20
+CHANGED  | nikol platonova           | Николь Платонова         | M69VVD | 13  | 4.523   | -0.086   | 32 ← 21
+CHANGED  | Alexander Uvarov          | Александр Уваров         | DYEKRX | 29  | 4.514   | +0.136   | 33 ← 32
 CHANGED  | Svetlana  Loginova        | Светлана Логинова        | JMV2JW | 25  | 4.510   | +4.510   | 34 ← -
+CHANGED  | Kseniia Anufrieva         | Ксения Ануфриева         | DPLKMX | 25  | 4.495   |          | 35 ← 25
 CHANGED  | Maksim Frolov             | Максим Фролов            | 0PGVEN | 22  | 4.479   | +4.479   | 36 ← -
 CHANGED  | Viktoriia Babaeva         | Виктория Бабаева         | 0X6EW4 | 14  | 4.479   | +4.479   | 37 ← -
+CHANGED  | Ekaterina Chudnenko       | Екатерина Чудненко       | 8GXE0D | 43  | 4.463   |          | 38 ← 27
+CHANGED  | daniil golinskikh         | Даниил Голинских         | EPV0WW | 13  | 4.436   | +0.007   | 39 ← 29
+CHANGED  | IVAN KOROL                | Иван Король              | JVPXWW | 41  | 4.415   | -0.062   | 40 ← 26
+CHANGED  | Timur Bairamukov          | Тимур Байрамуков         | 552MEP | 35  | 4.413   | +0.008   | 41 ← 30
 NEW      | artem kashpur             | Артем Кашпур             | L4PM4K | 18  | 4.380   | +4.380   | 43 ← -
 CHANGED  | Nikita Milekhin           | Никита Милехин           | ZWO6WP | 29  | 4.373   | +4.373   | 44 ← -
+CHANGED  | хиеу чан                  | хиеу чан                 | J5MJ6W | 37  | 4.372   |          | 45 ← 34
 NEW      | Mikhail Semenov           | Михаил Семенов           | P7GM5M | 37  | 4.324   | +4.324   | 46 ← -
-NEW      | Nikita Gusev              | Никита Гусев             | GE77LV | 15  | 4.279   | +4.279   | 52 ← -
-NEW      | Ivan Korzhenevskii        | Иван Корженевский        | JKMY9D | 28  | 4.102   | +4.102   | 58 ← -
-NEW      | ALEKSANDR  SHCHIPELEV     | Александр Щипелев        | 9JM267 | 48  | 4.024   | +4.024   | 65 ← -
-NEW      | Andrei Gerasimov          | Андрей Герасимов         | 5Q4L55 | 44  | 3.997   | +3.997   | 69 ← -
-CHANGED  | Sofia  Rodina             | София Родина             | EX2QNJ | 18  | 3.921   | +3.921   | 75 ← -
-NEW      | Aleksei Bazylev           |                          | YO5254 | 36  | 3.631   | +3.631   | 113 ← -
-NEW      | Aleksandr Solovev         | Александр Соловьев       | 67YVL0 | 44  | 3.339   | +3.339   | 149 ← -
-NEW      | Irina Kanygina            | Ирина Каныгина           | 2KK7DR | 22  | 3.332   | +3.332   | 152 ← -
-NEW      | Asya Antontceva           |                          | 5R7Y20 | 46  | 2.879   | +2.879   | 187 ← -
-CHANGED  | Nikolay Ivanov            | Николай Иванов           | YM2REG | 19  | 5.021   | +0.267   | 10 ← 15
-CHANGED  | Andrei Suslov             | Андрей Суслов            | M2DO2D | 35  | 4.617   | +0.244   | 26 ← 33
-CHANGED  | Grigorii Preobrazhenskii  | Григорий Преображенский  | JMWDO4 | 14  | 4.642   | +0.190   | 25 ← 28
-CHANGED  | Alexander Elfimov         | Александр Елфимов        | 567JML | 33  | 4.776   | +0.173   | 17 ← 22
-CHANGED  | Alexander Uvarov          | Александр Уваров         | DYEKRX | 29  | 4.514   | +0.136   | 33 ← 32
-CHANGED  | Andrey Zholudev           | Андрей Жолудев           | RYL76Z | 55  | 3.532   | +0.128   | 128 ← 124
-CHANGED  | Tima kuznetsov            | Тимофей Кузнецов         | EX0EOJ | 36  | 2.982   | +0.127   | 178 ← 168
 CHANGED  | Ekaterina Ogurtsova       | Екатерина Огурцова       | M2D5EV | 17  | 4.317   | +0.120   | 49 ← 40
-CHANGED  | Sofiia Sharonova          | София Шаронова           | 2PMWNR | 26  | 4.875   | +0.095   | 15 ← 14
-CHANGED  | Amir Salimgareev          | Амир Салимгареев         | 9DO4E7 | 19  | 4.771   | +0.093   | 18 ← 17
-CHANGED  | Artem Glinkin             | Артем Глинкин            | M9N97D | 42  | 4.714   | +0.079   | 20 ← 19
-CHANGED  | Vladislav Demchenko       | Владислав Демченко       | 2QK2RE | 15  | 3.749   | +0.052   | 95 ← 87
-CHANGED  | mariia grishina           | Мария Гришина            | JVY0NM | 13  | 5.332   | +0.045   | 3 ← 4
-CHANGED  | Maxim Belokopytov         | Максим Белокопытов       | MEOPKP | 21  | 3.776   | +0.038   | 93 ← 79
-CHANGED  | Ruslan Nurmatov           | Руслан Нурматов          | X2YW5X | 45  | 5.116   | +0.033   | 8 ← 7
-CHANGED  | Maxim Maltsev             | Максим Мальцев           | KXP2N6 | 20  | 5.121   | +0.024   | 7 ← 6
-CHANGED  | Vadim Amelin              | Вадим Амелин             | WZG2LL | 29  | 4.718   | +0.016   | 19 ← 16
-CHANGED  | Max Kulikov               | Максим Куликов           | 7JVO50 | 46  | 3.840   | +0.015   | 84 ← 72
-CHANGED  | Valeriy Petruk            | Валерий Петрук           | 2Z9X97 | 56  | 3.419   | +0.015   | 143 ← 125
-CHANGED  | Timur Bairamukov          | Тимур Байрамуков         | 552MEP | 35  | 4.413   | +0.008   | 41 ← 30
+NEW      | Nikita Gusev              | Никита Гусев             | GE77LV | 15  | 4.279   | +4.279   | 52 ← -
 CHANGED  | Dmitriy Demidenko         | Дмитрий Демиденко        | X2EKV4 | 57  | 4.246   | +0.007   | 53 ← 39
-CHANGED  | Anastasia Tulsanova       | Анастасия Тульсанова     | J599E4 | 17  | 3.685   | +0.007   | 107 ← 92
-CHANGED  | daniil golinskikh         | Даниил Голинских         | EPV0WW | 13  | 4.436   | +0.007   | 39 ← 29
+CHANGED  | Elena Shevchenko          | Елена Шевченко           | M2JEVD | 45  | 4.187   |          | 54 ← 41
+CHANGED  | Tung Hoang                | Тунг Хоанг               | J5J00J | 15  | 4.165   |          | 57 ← 44
+NEW      | Ivan Korzhenevskii        | Иван Корженевский        | JKMY9D | 28  | 4.102   | +4.102   | 58 ← -
+CHANGED  | Andrey Romashov           | Андрей Ромашов           | RX57KQ | 46  | 4.034   |          | 64 ← 50
+NEW      | ALEKSANDR  SHCHIPELEV     | Александр Щипелев        | 9JM267 | 48  | 4.024   | +4.024   | 65 ← -
+CHANGED  | Dmitry Eremin             | Дмитрий Еремин           | LWKNDQ | 53  | 3.997   |          | 68 ← 53
+NEW      | Andrei Gerasimov          | Андрей Герасимов         | 5Q4L55 | 44  | 3.997   | +3.997   | 69 ← -
+CHANGED  | Матвей кемаев             | Матвей кемаев            | G7Q22Q | 16  | 3.992   |          | 72 ← 56
+CHANGED  | Anton Yermakov            | Антон Ермаков            | 76VKYN | 39  | 3.987   |          | 73 ← 57
+CHANGED  | Sofia  Rodina             | София Родина             | EX2QNJ | 18  | 3.921   | +3.921   | 75 ← -
 CHANGED  | Nikolay Chernyshov        | Николай Чернышов         | RYX4WM | 31  | 3.911   | +0.001   | 76 ← 60
-CHANGED  | Vadim Maltsev             | Вадим Мальцев            | RYO2XE | 20  | 5.006   | -0.001   | 11 ← 9
-CHANGED  | Aliaksandr Kuchynski      | Александр Кучинский      | 4L56XV | 42  | 2.983   | -0.020   | 177 ← 155
-CHANGED  | viktoriia marulina        | Виктория Марулина        | M69VQD | 13  | 4.866   | -0.049   | 16 ← 11
-CHANGED  | Andrew Teterin            | Андрей Тетерин           | Y5R7WP | 19  | 3.839   | -0.051   | 85 ← 63
-CHANGED  | Karolina Krutova          | Каролина Крутова         | LZM065 | 14  | 4.575   | -0.059   | 30 ← 20
-CHANGED  | IVAN KOROL                | Иван Король              | JVPXWW | 41  | 4.415   | -0.062   | 40 ← 26
-CHANGED  | nikol platonova           | Николь Платонова         | M69VVD | 13  | 4.523   | -0.086   | 32 ← 21
-CHANGED  | Anna Trebukh              | Анна Требух              | KZYKVY | 18  | 3.741   | -0.088   | 97 ← 70
 CHANGED  | Ivan  Grigorev            | Иван Григорьев           | 7N6VOM | 31  | 3.868   | -0.094   | 82 ← 58
-CHANGED  | Dmitri Elfimov            | Дмитрий Елфимов          | Y4QMZP | 44  | 2.676   | -0.135   | 197 ← 171
-CHANGED  | Ruslana Dorma             | Руслана Дорма            | RDONPE | 21  | 4.610   | -0.173   | 27 ← 13
+CHANGED  | Max Kulikov               | Максим Куликов           | 7JVO50 | 46  | 3.840   | +0.015   | 84 ← 72
+CHANGED  | Andrew Teterin            | Андрей Тетерин           | Y5R7WP | 19  | 3.839   | -0.051   | 85 ← 63
+CHANGED  | Maxim Belokopytov         | Максим Белокопытов       | MEOPKP | 21  | 3.776   | +0.038   | 93 ← 79
+CHANGED  | Vladislav Demchenko       | Владислав Демченко       | 2QK2RE | 15  | 3.749   | +0.052   | 95 ← 87
+CHANGED  | Anna Trebukh              | Анна Требух              | KZYKVY | 18  | 3.741   | -0.088   | 97 ← 70
+CHANGED  | Nikolay Sidorov           | Николай Сидоров          | X26XR7 | 34  | 3.690   |          | 106 ← 90
+CHANGED  | Anastasia Tulsanova       | Анастасия Тульсанова     | J599E4 | 17  | 3.685   | +0.007   | 107 ← 92
+CHANGED  | Evgenia Filippova         | Евгения Филиппова        | V45XZJ | 49  | 3.634   |          | 112 ← 96
+NEW      | Aleksei Bazylev           |                          | YO5254 | 36  | 3.631   | +3.631   | 113 ← -
+CHANGED  | Ruslana Shulga            | Руслана Шульга           | D9WD2Y | 31  | 3.568   |          | 123 ← 106
+CHANGED  | Andrey Zholudev           | Андрей Жолудев           | RYL76Z | 55  | 3.532   | +0.128   | 128 ← 124
 CHANGED  | Aleksandr Terskov         | Александр Терсков        | Y4DZ7P | 58  | 3.518   | -0.176   | 133 ← 88
+CHANGED  | Valeriy Petruk            | Валерий Петрук           | 2Z9X97 | 56  | 3.419   | +0.015   | 143 ← 125
+CHANGED  | Vladimir  Merzliakov      | Владимир Мерзляков       | LVO2J6 | 38  | 3.399   |          | 144 ← 126
+CHANGED  | Anton Lukin               | Антон Лукин              | 4ZO6EG | 35  | 3.385   |          | 147 ← 129
+NEW      | Aleksandr Solovev         | Александр Соловьев       | 67YVL0 | 44  | 3.339   | +3.339   | 149 ← -
+CHANGED  | Pham Thanh Tung           | Фам Тхань Тунг           | 5E5990 | 52  | 3.333   |          | 151 ← 132
+NEW      | Irina Kanygina            | Ирина Каныгина           | 2KK7DR | 22  | 3.332   | +3.332   | 152 ← -
+CHANGED  | Nadezhda Ryzhkova         | Надежда Рыжкова          | 0Q5LV2 | 34  | 3.294   |          | 156 ← 136
+CHANGED  | Tatiana Berezkina         | Татьяна Березкина        | KX66PQ | 41  | 3.261   |          | 158 ← 138
+CHANGED  | Kseniia Guseva            | Ксения Гусева            | JY7GPJ | 29  | 3.073   |          | 169 ← 149
+CHANGED  | Oleg Teterin              | Олег Тетерин             | KZY0V6 | 51  | 3.041   |          | 172 ← 152
+CHANGED  | Aliaksandr Kuchynski      | Александр Кучинский      | 4L56XV | 42  | 2.983   | -0.020   | 177 ← 155
+CHANGED  | Tima kuznetsov            | Тимофей Кузнецов         | EX0EOJ | 36  | 2.982   | +0.127   | 178 ← 168
+CHANGED  | Diana Grigoryan           | Диана Григорян           | XORY75 | 17  | 2.935   |          | 182 ← 161
+CHANGED  | Ilia Antontsev            | Илья Антонцев            | W5NXVY | 47  | 2.928   |          | 184 ← 163
+NEW      | Asya Antontceva           |                          | 5R7Y20 | 46  | 2.879   | +2.879   | 187 ← -
+CHANGED  | Dmitri Elfimov            | Дмитрий Елфимов          | Y4QMZP | 44  | 2.676   | -0.135   | 197 ← 171
 NEW      | Hung Nguyen               | Нгуен Хунг               | OE9007 | 27  | NR      |          | -
 NEW      | Panasik Maria             | Панасик Мария            | NVPL9W | 43  | NR      |          | -
 NEW      | Anna Mironova             | Анна Миронова            | D4709M | 44  | NR      |          | -
@@ -772,7 +797,6 @@ NEW      | Nastya Mikhailova         |                          | L4KQ6K | 30  |
 CHANGED  | Vera Ilina                | Вера Ильина              | O69DPP | 31  | NR      |          | -
 CHANGED  | Andrey Chernikov          | Андрей Черников          | 67D7VG | 53  | NR      |          | -
 CHANGED  | Nikolay Lukashev          | Николай Лукашев          | ONP4EE | 41  | NR      |          | -
-CHANGED  | Anton Lukin               | Антон Лукин              | 4ZO6EG | 35  | 3.385   |          | 147 ← 129
 CHANGED  | Ivan Leontev              | Иван Леонтьев            | 0ZGZ4N | 49  | NR      |          | -
 CHANGED  | Phuong Anh Trinh          | Фуонг Ань Тринь          | QX9YN0 | 23  | NR      |          | -
 CHANGED  | Philip Lavrentiev         | Филипп Лаврентьев        | KY7L6Y | 45  | NR      |          | -
@@ -780,12 +804,10 @@ CHANGED  | Andrey  Davidchik         | Андрей Давидчик          | 
 CHANGED  | Kirill Sirin              | Кирилл Сирин             | YXN5ND | 36  | NR      |          | -
 CHANGED  | Le Hong Minh              | Ле Хонг Мин              | V2R0ZE | 59  | NR      |          | -
 CHANGED  | Elena Levoshina           | Елена Левошина           | D9ZW6L | 37  | NR      |          | -
-CHANGED  | Andrey Romashov           | Андрей Ромашов           | RX57KQ | 46  | 4.034   |          | 64 ← 50
 CHANGED  | Alexander  Smirnov        | Александр Смирнов        | OZRJ6L | 27  | NR      |          | -
 CHANGED  | Olga Voron                | Ольга Ворон              | JJ696D | 53  | NR      |          | -
 CHANGED  | Liana Brix                | Льяна Вязовская          | QPG600 | 62  | NR      |          | -
 CHANGED  | Сергей Вдовин             | Сергей Вдовин            | 99RYNV | 61  | NR      |          | -
-CHANGED  | Nadezhda Ryzhkova         | Надежда Рыжкова          | 0Q5LV2 | 34  | 3.294   |          | 156 ← 136
 CHANGED  | Ma Chuong Hoang           | Ма Чуонг Хоанг           | 7J5ZY0 | 36  | NR      |          | -
 CHANGED  | Hoang Thai                | Хоанг Тай                | JP0KX4 | 27  | NR      |          | -
 CHANGED  | Daria Shutova             | Дарья Шутова             | QJZ6MD |     | NR      |          | -
@@ -795,50 +817,28 @@ CHANGED  | Ivan Burimskiy            | Иван Буримский           | 6
 CHANGED  | Nga Trinh                 | Нга Трин                 | WKXWWM | 32  | NR      |          | -
 CHANGED  | Ksenia  Bezrukova         | Ксения Безрукова         | V20JL7 | 36  | NR      |          | -
 CHANGED  | Andrei  Katyrin           | Андрей Катырин           | 0POLMN | 39  | NR      |          | -
-CHANGED  | Ekaterina Chudnenko       | Екатерина Чудненко       | 8GXE0D | 43  | 4.463   |          | 38 ← 27
 CHANGED  | Alina Ilicheva            | Алина Ильичева           | 76RPVN | 41  | NR      |          | -
-CHANGED  | Nikolay Sidorov           | Николай Сидоров          | X26XR7 | 34  | 3.690   |          | 106 ← 90
-CHANGED  | Evgenia Filippova         | Евгения Филиппова        | V45XZJ | 49  | 3.634   |          | 112 ← 96
-CHANGED  | Tung Hoang                | Тунг Хоанг               | J5J00J | 15  | 4.165   |          | 57 ← 44
 CHANGED  | Ekaterina  Efremova       | Екатерина Ефремова       | P5ML0M | 31  | NR      |          | -
 CHANGED  | Bảo  Nguyễn               | Бо Нгуен                 | YN0KOG | 22  | NR      |          | -
-CHANGED  | Anton Yermakov            | Антон Ермаков            | 76VKYN | 39  | 3.987   |          | 73 ← 57
-CHANGED  | Pham Thanh Tung           | Фам Тхань Тунг           | 5E5990 | 52  | 3.333   |          | 151 ← 132
 CHANGED  | Tanya Berezkina           | Таня Березкина           | J5WX64 | 41  | NR      |          | -
-CHANGED  | Tatiana Berezkina         | Татьяна Березкина        | KX66PQ | 41  | 3.261   |          | 158 ← 138
-CHANGED  | Dmitry Eremin             | Дмитрий Еремин           | LWKNDQ | 53  | 3.997   |          | 68 ← 53
-CHANGED  | хиеу чан                  | хиеу чан                 | J5MJ6W | 37  | 4.372   |          | 45 ← 34
 CHANGED  | Ekaterina Afanaseva       | Екатерина Афанасьева     | RDQDKN | 38  | NR      |          | -
 CHANGED  | Romualds Povasars         | Ромуальдас Повасарс      | V6E67P | 34  | NR      |          | -
-CHANGED  | Ruslana Shulga            | Руслана Шульга           | D9WD2Y | 31  | 3.568   |          | 123 ← 106
 CHANGED  | Anna Kazakova             | Анна Казакова            | D9E46X | 49  | NR      |          | -
 CHANGED  | Natalya Popova            | Наталья Попова           | O6GRE2 | 63  | NR      |          | -
-CHANGED  | Elena Shevchenko          | Елена Шевченко           | M2JEVD | 45  | 4.187   |          | 54 ← 41
-CHANGED  | Yana Newell               | Яна Невель               | 3LWKMQ | 28  | 5.740   |          | 1 ← 1
 CHANGED  | Jason  Goldstein          | Джейсон Гольдштейн       | D9OJ2M | 37  | NR      |          | -
-CHANGED  | Maria Klokotzky           | Мария Клокоцки           | 9PR06E | 39  | 4.992   |          | 12 ← 10
-CHANGED  | Vladimir  Merzliakov      | Владимир Мерзляков       | LVO2J6 | 38  | 3.399   |          | 144 ← 126
-CHANGED  | Diana Grigoryan           | Диана Григорян           | XORY75 | 17  | 2.935   |          | 182 ← 161
 CHANGED  | Vitalii Ermilov           | Виталий Ермилов          | JYXZNW | 40  | NR      |          | -
-CHANGED  | Karina Kashtaner          | Карина Каштанер          | 4PK4GM | 20  | 4.576   |          | 29 ← 23
 CHANGED  | Quoc Thang Nguyen         | Куок Тханг Нгуен         | 7JX559 | 23  | NR      |          | -
 CHANGED  | Irina Tseboeva            | Ирина Цебоева            | 7ZYR59 | 34  | NR      |          | -
 CHANGED  | Veronika I.               | Вероника Искандирова     | JMPR6M | 29  | NR      |          | -
 CHANGED  | Elena Levina              | Елена Левина             | 7KJ4YM | 55  | NR      |          | -
-CHANGED  | Ilia Antontsev            | Илья Антонцев            | W5NXVY | 47  | 2.928   |          | 184 ← 163
-CHANGED  | Oleg Teterin              | Олег Тетерин             | KZY0V6 | 51  | 3.041   |          | 172 ← 152
 CHANGED  | Nikolay Anankin           | Николай Ананкин          | 90D26K | 46  | NR      |          | -
 CHANGED  | Vadik P.                  | Вадик П                  | NNN5EZ | 38  | NR      |          | -
 CHANGED  | Iaroslava Popovich        | Ярослава Попович         | DD0OJM | 36  | NR      |          | -
-CHANGED  | Kseniia Guseva            | Ксения Гусева            | JY7GPJ | 29  | 3.073   |          | 169 ← 149
 CHANGED  | Aleksey Nikolaev          | Алексей Николаев         | 7KWONM | 36  | NR      |          | -
 CHANGED  | Alexandr  Ermokhin        | Александр Ермохин        | R4NQ4N | 42  | NR      |          | -
 CHANGED  | Май Фыонг Лоан            | Май Фыонг Лоан           | 2DEQPR | 34  | NR      |          | -
 CHANGED  | Nikita Smirnov            | Никита Смирнов           | V60LZ7 | 27  | NR      |          | -
-CHANGED  | Kseniia Anufrieva         | Ксения Ануфриева         | DPLKMX | 25  | 4.495   |          | 35 ← 25
 CHANGED  | Сергей Борисенко          | Сергей Борисенко         | NKG20W | 43  | NR      |          | -
-CHANGED  | Yaroslav Prostakov        | Ярослав Простаков        | EP0YVV | 29  | 5.319   |          | 4 ← 3
-CHANGED  | Матвей кемаев             | Матвей кемаев            | G7Q22Q | 16  | 3.992   |          | 72 ← 56
 CHANGED  | Preobrazhenskii Vladislav | Преображенский Владислав | DDR2ZX | 49  | NR      |          | -
 CHANGED  | Konstantin Strokov        | Константин Строков       | EPG97M | 45  | NR      |          | -
 CHANGED  | Ivan Repetuev             | Иван Репетуев            | PGPXLX | 33  | NR      |          | -
